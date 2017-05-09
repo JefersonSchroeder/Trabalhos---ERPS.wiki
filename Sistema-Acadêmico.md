@@ -2,11 +2,12 @@
 
 ### Cadastro
 
-* [Cadastrar Aluno](cadastrarAluno)
-* [Cadastrar Enturmação](cadastrarEnturmacao)
-* [Cadastrar Disciplina](cadastrarDisciplica)
-* [Cadastrar Professor](cadastrarProfessor)
-* [Cadastrar Responsável](cadastrarResponsavel)
+* [Cadastrar Aluno](cadastrar-Aluno)
+* [Cadastrar Enturmação](cadastrar-Enturmacao)
+* [Cadastrar Disciplina](cadastrar-Disciplica)
+* [Cadastrar Professor](cadastrar-Professor)
+* [Cadastrar Responsável](cadastrar-Responsavel)
+* [Cadastrar Turma](Cadastrar-Turma)
 
 
 ### Financeiro
