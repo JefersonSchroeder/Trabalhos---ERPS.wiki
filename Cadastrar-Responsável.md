@@ -1,4 +1,4 @@
-### Cadastrar Responsável
+### CADASTRAR RESPONSÁVEL
 
 ### DESCRIÇÃO
 Efetuar o cadastro dos responsáveis pelo aluno
