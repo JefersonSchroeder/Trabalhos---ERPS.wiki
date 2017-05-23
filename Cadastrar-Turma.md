@@ -22,7 +22,7 @@ Efetuar o cadastro de turmas no sistema.
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso" 
 
 ### FLUXOS ALTERNATIVOS 
-** Fluxo Alternativo **
+
 1. Sistema valida regra de negócio RN1.
 
 
