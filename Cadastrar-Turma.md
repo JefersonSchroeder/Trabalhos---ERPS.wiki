@@ -1,5 +1,4 @@
-### NOME
-Cadastrar Turma
+### CADASTRAR TURMA
 
 ### DESCRIÇÃO
 Efetuar o cadastro de turmas no sistema.
