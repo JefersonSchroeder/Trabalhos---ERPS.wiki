@@ -3,10 +3,10 @@
 ### Cadastro
 
 * [Cadastrar Aluno](cadastrar-Aluno)
-* [Cadastrar Enturmação](cadastrar-Enturmacao)
-* [Cadastrar Disciplina](cadastrar-Disciplica)
-* [Cadastrar Professor](cadastrar-Professor)
-* [Cadastrar Responsável](cadastrar-Responsavel)
+* [Cadastrar Enturmação](Cadastrar-Enturmacao)
+* [Cadastrar Disciplina](Cadastrar-Disciplica)
+* [Cadastrar Professor](Cadastrar-Professor)
+* [Cadastrar Responsável](Cadastrar-Responsavel)
 * [Cadastrar Turma](Cadastrar-Turma)
 
 
