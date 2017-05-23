@@ -24,8 +24,8 @@ Efetuar o cadastro da disciplina.
 7. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso".
 
 ### FLUXOS ALTERNATIVOS 
-** Nome do responsável duplicado **
-  1. Sistema valida regra de negócio R1.
+
+1. Sistema valida regra de negócio R1.
 
 
 ### ESTRUTURAS DE DADOS
