@@ -28,12 +28,17 @@ Efetuar a inclusão do aluno em uma turma.
 
 
 ### FLUXOS ALTERNATIVOS 
-
-1.
+**Fluxo alternativo - passo 8
+1. Usuário seleciona mais alunos do que permite no cadastro da turma
+2. O sistema exibe mensagem "Limite de turma ultrapassado"
+3. O sistema não efetua a enturmação
 
 ### ESTRUTURAS DE DADOS
-**(RESPONSÁVEL)**
-1.
+**(ENTURMAÇÃO)**
+1. Turma
+2. Aluno
+3. Data
+4. Funcionário
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** Validar limite de alunos por turma
