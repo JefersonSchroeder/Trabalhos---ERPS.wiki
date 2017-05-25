@@ -26,6 +26,7 @@
 
 ### Acadêmico
 
+* [Enturmar Aluno](Enturmar-Aluno)
 * [Requerer Mudança de Turma](Requerer-Mudança-de-Turma)
 * [Cancelar Enturmação](Cancelar-Enturmação)
 * [Manter Ficha Financeira](Manter-Ficha-Financeira)
