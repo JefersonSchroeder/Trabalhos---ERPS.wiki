@@ -5,6 +5,7 @@ Efetuar pedido de requerimento de mudança de turma.
 
 ### ATORES
 1. Funcionários da Secretaria.
+2. Aluno.
 
 ### PRÉ-CONDIÇÕES
 1. [Aluno cadastrado](Cadastrar-Aluno)
@@ -12,7 +13,7 @@ Efetuar pedido de requerimento de mudança de turma.
 
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de enturmação 
+1. Sistema 
 2. Sistema mostra a seleção de turmas(apenas do ano letivo atual)
 3. Usuário seleciona turma desejada
 4. Sistema vai exibir alunos ja enturmados naquela turma(se houver)
