@@ -40,4 +40,4 @@ Consultar notas no boletim.
 ### REGRAS DE NEGÓCIO
 
 **(RN1)** 
-
+ - N/A
