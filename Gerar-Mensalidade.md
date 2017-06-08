@@ -24,10 +24,8 @@ Emitir boleto de mensalidade.
 
 
 ### FLUXOS ALTERNATIVOS 
-**Fluxo alternativo**
-1. Usuário seleciona mais alunos do que permite no cadastro da turma.
-2. O sistema exibe mensagem "Limite de turma ultrapassado".
-3. O sistema não efetua a enturmação.
+
+Não possuí fluxo alternativo.
 
 ### ESTRUTURAS DE DADOS
 **(GERAR BOLETO)**
